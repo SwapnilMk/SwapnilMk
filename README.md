@@ -250,16 +250,6 @@ I'm **Swapnil Mahadik**, a Full Stack Developer with 2+ years of experience desi
 
 ---
 
-## 🏅 Achievements
-
-<div align="center">
-  <a href="https://holopin.io/@SwapnilMk">
-    <img src="https://holopin.me/SwapnilMk" alt="SwapnilMk's Holopin badges" />
-  </a>
-</div>
-
----
-
 ## ☕ Support Me
 
 <div align="center">
