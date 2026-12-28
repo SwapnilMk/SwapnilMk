@@ -1,103 +1,167 @@
-<h1 align='center'>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&center=true&vCenter=true&random=false&width=700&height=80&lines=%E2%9C%A8+Hey%2C+I'm+Swapnil.+You+are+Welcome!+%F0%9F%8C%9F" alt="Typing SVG" />
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&center=true&vCenter=true&random=false&width=700&height=80&lines=%E2%9C%A8+Hey%2C+I'm+Swapnil+Mahadik!+%F0%9F%8C%9F;Full+Stack+Developer+%7C+Mumbai%2C+India" alt="Typing SVG" />
 </h1>
 
-<h3 align='center'>
-  A passionate Frontend Developer from India <img style="vertical-align: sub" src="https://static.vecteezy.com/system/resources/previews/011/571/519/original/circle-flag-of-india-free-png.png" alt="India Flag" width="18" />
+<h3 align="center">
+  Full Stack Developer from Mumbai, India 🇮🇳
 </h3>
 
-
-<div align='center'>
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=SwapnilMk&style=flat-square&color=blue" alt="Profile Views" />
 </div>
 <br/>
-<img src="./Assets/Dev_banner.png" alt="Front End Developer Banner" />
+<img src="./Assets/Dev_banner.png" alt="Full Stack Developer Banner" />
 <br/>
 
-<h2 align="left">About me</h2>
+## 👨‍💻 About Me
 
-###
-🌍  I'm Swapnil, based in India, and I'm passionate about coding and technology.
+I'm **Swapnil Mahadik**, a Full Stack Developer with 2+ years of experience designing and building scalable, maintainable web applications using **React, Next.js, TypeScript, Node.js**, and cloud infrastructure.
 
-🔭 I’m currently working on **<a href="https://github.com/SwapnilMk/techtea" target="_blank">Techtea</a>** <img style="vertical-align: bottom" src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" alt="Daily Coding" width="30" />
+- 💼 Currently working as a **Full-stack Developer** at **Mytek Innovations Pvt Ltd** (Navi Mumbai)
+- 🌐 Portfolio & Case Studies: **[iamswapnil.com](https://iamswapnil.com)** · 📄 **[Resume](https://iamswapnil.com/resume)**
+- 🛠️ I build end-to-end products combining modern frontends (**Next.js, React, Tailwind CSS, shadcn/ui**) with robust backends (**Node.js, Express, MongoDB, PostgreSQL, Prisma, Redis**) and cloud deployments (**AWS, Docker, Vercel, CI/CD**)
+- 🤖 Exploring AI workflows & decision-intelligence systems with **LangChain, LangGraph, OpenAI, and Claude**
+- 🤝 Open to full-stack engineering roles, freelance builds, and technical collaborations
+- ✉️ Reach me at **[info@iamswapnil.com](mailto:info@iamswapnil.com)** or **[mswapnil218@gmail.com](mailto:mswapnil218@gmail.com)**
 
-💻 All of my projects are available at **[My Portfolio](https://swapnil-portfolioweb.netlify.app/)**
+---
 
-💬 Ask me about **Frontend Development**
+## 🔰 Let's Connect
 
-💗 Love to talk about **Research and Innovation!**
-  
-🧠  I'm actively learning and experimenting with JavaScript frameworks, with a particular focus on ReactJs. I'm excited about building interactive and dynamic web applications.works
-
-🎯  My goals:<br>   - Master Next.js and build production-ready applications with it.<br>   - Contribute to open-source projects that align with my interests.<br>   - Continuously improve my problem-solving and coding skills.<br><br>🎲  Fun fact: I'm an avid game enthusiast. When I'm not coding, you can often find me strategizing and having a great time playing games with friends and family.</p>
-
-🤝  I'm open to collaborating on interesting projects. If you have a project idea or need a hand, let's connect and make something great together!
-
-✉️  Feel free to reach out to me at <a href="mailto:mswapnil218@gmail.com" target="_blank">mswapnil218@gmail.com</a>
-
-###
-
-## 🔰 Let's Connect:
-
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnilmk/)
-[![twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/swapy_mk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://iamswapnil.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnilmk/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Swapy_mk)
+[![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)](https://peerlist.io/swapnilmk)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/539124283360804892)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/swapyy_mk/)
+[![Work Email](https://img.shields.io/badge/info%40iamswapnil.com-18181B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:info@iamswapnil.com)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mswapnil218@gmail.com)
 
+---
 
-## ‍🎃 Coding Profile:
+## 🧩 Coding Profiles
 
-[![leetcode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/SwapnilMk/)
-[![hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/swapnil_dev)
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/SwapnilMk/)
+[![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/swapnil_dev)
 
+---
 
+## 🛠️ Tech Stack
 
-## ♨ Languages and Tools:
-
+**Languages & Frontend**  
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![reactjs](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![reactrouter](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/en/main)
-[![reduxjs](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org)
-[![jquery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)](https://jquery.com/)
-[![nodejs](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
-[![html5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://www.w3.org/html/)
-[![css3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://www.w3schools.com/css/)
-[![json](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
-[![webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=Webpack&logoColor=white)](https://webpack.js.org)
-[![babeljs](https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=white)](https://babeljs.io/)
-[![bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
-[![tailwindcss](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![material ui](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
-[![git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white)](https://www.canva.com/)
-[![netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)](https://ui.shadcn.com/)
+[![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)](https://tanstack.com/query)
+[![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white)](https://redux-toolkit.js.org/)
+[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
+
+**Backend, Databases & AI**  
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
+[![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)](https://graphql.org/)
+[![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)](https://socket.io/)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
+
+**Cloud, DevOps & Testing**  
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![github pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=GitHub%20Pages&logoColor=white)](https://pages.github.com/)
-[![visualstudio](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/)
-[![adobe photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)](https://www.adobe.com/in/products/photoshop.html)
-[![microsoft office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)](https://www.office.com/)
-[![notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/)
-[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
-[![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/)
-[![Bitbucket](https://img.shields.io/badge/Bitbucket-0747a6?style=for-the-badge&logo=bitbucket&logoColor=white)](https://bitbucket.org/)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)](https://jestjs.io/)
+[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
 
+---
 
-## 🏆 Trophies:
+## 📌 Pinned Repositories
 
-<a href="https://github.com/ryo-ma/github-profile-trophy"></a>
-<img width="98%" alt="Trophy" src="https://github-profile-trophy.vercel.app/?username=swapnilMk&row=4&theme=onedark&no-frame=true" />
+<div align="center">
+  <a href="https://github.com/SwapnilMk/portfolio-website" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=default" />
+      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" alt="portfolio-website" />
+    </picture>
+  </a>
+  <a href="https://github.com/SwapnilMk/real-estate-management-system" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=default" />
+      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" alt="real-estate-management-system" />
+    </picture>
+  </a>
+  <a href="https://github.com/SwapnilMk/vue-ecommerce-app" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=default" />
+      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" alt="vue-ecommerce-app" />
+    </picture>
+  </a>
+  <a href="https://github.com/SwapnilMk/expense-tracker" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=default" />
+      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" alt="expense-tracker" />
+    </picture>
+  </a>
+</div>
 
+---
 
-## <img style="vertical-align: sub" src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=50&center=true&vCenter=true&random=false&width=30&height=22&lines=%F0%9F%92%96" alt="Typing SVG" /> Popular Repository:
+## ✍️ Latest Blog Posts
 
-<div align="center"><a href="https://github.com/SwapnilMk/techtea" target="_blank">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=swapnilMk&repo=techtea&cache_seconds=86400&theme=radical" alt="techtea Repository" />
-</a></div>
+<!-- BLOG-POST-LIST:START -->
+- [Building Composable Design Systems with shadcn/ui & Tailwind v4](https://iamswapnil.com/blog/building-composable-design-systems-with-shadcn-ui-and-tailwind-v4) — *Dec 2026 · 8 min read*
+- [Shipping Reliable AI Workflows with LangChain, Claude, and TypeScript](https://iamswapnil.com/blog/production-ai-agents-with-langchain-and-typescript) — *Nov 2026 · 9 min read*
+- [Designing Keyboard-First UI & Command Palettes with Radix and cmdk](https://iamswapnil.com/blog/accessible-command-palettes-and-keyboard-first-ui-in-react) — *Oct 2026 · 8 min read*
+- [Practical Performance Patterns for Next.js App Router & Server Components](https://iamswapnil.com/blog/optimizing-nextjs-app-router-performance-and-server-components) — *Aug 2026 · 8 min read*
+- [Implementing Passwordless WebAuthn & Biometric Auth in Next.js](https://iamswapnil.com/blog/webauthn-biometric-auth-in-nextjs) — *May 2026 · 9 min read*
+<!-- BLOG-POST-LIST:END -->
 
-## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=50&center=true&vCenter=true&random=false&width=30&height=24&lines=%F0%9F%92%AB" alt="Typing SVG" /> Github Stats:
+👉 Read all articles at **[iamswapnil.com/blog](https://iamswapnil.com/blog)**
 
-<div align="center"><img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=swapnilMk&show_icons=true&theme=radical&count_private=true&include_all_commits=true"&custom_title="My Stats" align = "center" alt="Github Stats" /></div>
+---
 
+## 📊 GitHub Stats
 
-## Support Me
-<a href="https://www.buymeacoffee.com/mswapnilmk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=default&count_private=true&include_all_commits=true&custom_title=My%20Stats" />
+    <img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=default" />
+    <img src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical" alt="Top Languages" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SwapnilMk&theme=radical" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=SwapnilMk&theme=default" />
+    <img src="https://streak-stats.demolab.com/?user=SwapnilMk&theme=radical" alt="GitHub Streak" />
+  </picture>
+</div>
+
+---
+
+## ☕ Support Me
+
+<a href="https://www.buymeacoffee.com/mswapnilmk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" /></a>

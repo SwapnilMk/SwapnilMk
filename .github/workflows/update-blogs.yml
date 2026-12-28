@@ -1,0 +1,106 @@
+name: Update Blog Posts
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-blogs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch latest blog posts and update README
+        run: |
+          node - <<'EOF'
+          const fs = require("fs");
+
+          const BLOG_TS_URL =
+            "https://raw.githubusercontent.com/SwapnilMk/portfolio-website/main/config/blog.ts";
+          const SITE_BLOG_URL = "https://iamswapnil.com/blog";
+          const START_MARKER = "<!-- BLOG-POST-LIST:START -->";
+          const END_MARKER = "<!-- BLOG-POST-LIST:END -->";
+
+          async function main() {
+            const res = await fetch(BLOG_TS_URL);
+            if (!res.ok) {
+              throw new Error(`Failed to fetch blog.ts: ${res.status} ${res.statusText}`);
+            }
+            const source = await res.text();
+
+            // Match top-level post entries in blogPosts array
+            const postRegex =
+              /slug:\s*"([^"]+)"[\s\S]*?title:\s*(?:\n\s*)?"([^"]+)"[\s\S]*?date:\s*"([^"]+)"[\s\S]*?readingTime:\s*"([^"]+)"/g;
+
+            const posts = [];
+            let match;
+            while ((match = postRegex.exec(source)) !== null && posts.length < 5) {
+              posts.push({
+                slug: match[1],
+                title: match[2],
+                date: match[3],
+                readingTime: match[4],
+              });
+            }
+
+            if (posts.length === 0) {
+              throw new Error("No blog posts parsed from config/blog.ts");
+            }
+
+            const listMarkdown = posts
+              .map(
+                (p) =>
+                  `- [${p.title}](${SITE_BLOG_URL}/${p.slug}) — *${p.date} · ${p.readingTime}*`
+              )
+              .join("\n");
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const startIdx = readme.indexOf(START_MARKER);
+            const endIdx = readme.indexOf(END_MARKER);
+
+            if (startIdx === -1 || endIdx === -1 || endIdx <= startIdx) {
+              throw new Error("Blog list markers not found in README.md");
+            }
+
+            const updated =
+              readme.slice(0, startIdx + START_MARKER.length) +
+              "\n" +
+              listMarkdown +
+              "\n" +
+              readme.slice(endIdx);
+
+            if (updated !== readme) {
+              fs.writeFileSync("README.md", updated, "utf8");
+              console.log(`Updated README.md with ${posts.length} blog posts.`);
+            } else {
+              console.log("README.md is already up to date.");
+            }
+          }
+
+          main().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: update latest blog posts in README"
+            git push
+          else
+            echo "No changes to commit."
+          fi
