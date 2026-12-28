@@ -6,43 +6,56 @@
   Full Stack Developer from Mumbai, India 🇮🇳
 </h3>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/SwapnilMk?tab=followers">
+    <img src="https://img.shields.io/github/followers/SwapnilMk?label=Followers&style=flat-square&color=0077B5" alt="GitHub Followers" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=SwapnilMk&style=flat-square&color=blue" alt="Profile Views" />
-</div>
-<br/>
-<img src="./Assets/Dev_banner.png" alt="Full Stack Developer Banner" />
-<br/>
+  <a href="https://iamswapnil.com">
+    <img src="https://img.shields.io/badge/Portfolio-iamswapnil.com-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://iamswapnil.com/resume">
+    <img src="https://img.shields.io/badge/Resume-View-2EC866?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+</p>
 
 ## 👨‍💻 About Me
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Full Stack Developer Coding" width="400" />
 
 I'm **Swapnil Mahadik**, a Full Stack Developer with 2+ years of experience designing and building scalable, maintainable web applications using **React, Next.js, TypeScript, Node.js**, and cloud infrastructure.
 
 - 💼 Currently working as a **Full-stack Developer** at **Mytek Innovations Pvt Ltd** (Navi Mumbai)
 - 🌐 Portfolio & Case Studies: **[iamswapnil.com](https://iamswapnil.com)** · 📄 **[Resume](https://iamswapnil.com/resume)**
-- 🛠️ I build end-to-end products combining modern frontends (**Next.js, React, Tailwind CSS, shadcn/ui**) with robust backends (**Node.js, Express, MongoDB, PostgreSQL, Prisma, Redis**) and cloud deployments (**AWS, Docker, Vercel, CI/CD**)
+- 🛠️ Building end-to-end products with **Next.js, React, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Prisma, Redis**
+- ☁️ Deploying & automating with **AWS, Docker, Kubernetes, Vercel, and GitHub Actions**
 - 🤖 Exploring AI workflows & decision-intelligence systems with **LangChain, LangGraph, OpenAI, and Claude**
 - 🤝 Open to full-stack engineering roles, freelance builds, and technical collaborations
 - ✉️ Reach me at **[info@iamswapnil.com](mailto:info@iamswapnil.com)** or **[mswapnil218@gmail.com](mailto:mswapnil218@gmail.com)**
+
+<br clear="right" />
 
 ---
 
 ## 🔰 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://iamswapnil.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnilmk/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Swapy_mk)
-[![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)](https://peerlist.io/swapnilmk)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/539124283360804892)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/swapyy_mk/)
-[![Work Email](https://img.shields.io/badge/info%40iamswapnil.com-18181B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:info@iamswapnil.com)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mswapnil218@gmail.com)
-
----
+<p align="left">
+  <a href="https://iamswapnil.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/swapnilmk/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Swapy_mk"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://peerlist.io/swapnilmk"><img src="https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist" /></a>
+  <a href="https://discord.com/users/539124283360804892"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.instagram.com/swapyy_mk/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:info@iamswapnil.com"><img src="https://img.shields.io/badge/info%40iamswapnil.com-18181B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Work Email" /></a>
+  <a href="mailto:mswapnil218@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
 ## 🧩 Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/SwapnilMk/)
-[![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/swapnil_dev)
+<p align="left">
+  <a href="https://leetcode.com/u/SwapnilMk/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/swapnil_dev"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" /></a>
+</p>
 
 ---
 
@@ -92,36 +105,68 @@ I'm **Swapnil Mahadik**, a Full Stack Developer with 2+ years of experience desi
 
 ## 📌 Pinned Repositories
 
-<div align="center">
-  <a href="https://github.com/SwapnilMk/portfolio-website" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=default" />
-      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" alt="portfolio-website" />
-    </picture>
-  </a>
-  <a href="https://github.com/SwapnilMk/real-estate-management-system" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=default" />
-      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" alt="real-estate-management-system" />
-    </picture>
-  </a>
-  <a href="https://github.com/SwapnilMk/vue-ecommerce-app" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=default" />
-      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" alt="vue-ecommerce-app" />
-    </picture>
-  </a>
-  <a href="https://github.com/SwapnilMk/expense-tracker" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=default" />
-      <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" alt="expense-tracker" />
-    </picture>
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://github.com/SwapnilMk/portfolio-website" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=portfolio-website&theme=radical" alt="portfolio-website" />
+        </picture>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/SwapnilMk/amorattar" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=amorattar&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=amorattar&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=amorattar&theme=radical" alt="amorattar" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/SwapnilMk/real-estate-management-system" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=real-estate-management-system&theme=radical" alt="real-estate-management-system" />
+        </picture>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/SwapnilMk/vue-ecommerce-app" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=vue-ecommerce-app&theme=radical" alt="vue-ecommerce-app" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/SwapnilMk/PDFCodeGen" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=PDFCodeGen&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=PDFCodeGen&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=PDFCodeGen&theme=radical" alt="PDFCodeGen" />
+        </picture>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/SwapnilMk/expense-tracker" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=default" />
+          <img src="https://github-readme-stats-mu-dusky.vercel.app/api/pin/?username=SwapnilMk&repo=expense-tracker&theme=radical" alt="expense-tracker" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -139,29 +184,93 @@ I'm **Swapnil Mahadik**, a Full Stack Developer with 2+ years of experience desi
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 GitHub Trophies
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=default&count_private=true&include_all_commits=true&custom_title=My%20Stats" />
-    <img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=default" />
-    <img src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical" alt="Top Languages" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SwapnilMk&theme=radical" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=SwapnilMk&theme=default" />
-    <img src="https://streak-stats.demolab.com/?user=SwapnilMk&theme=radical" alt="GitHub Streak" />
-  </picture>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=SwapnilMk&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=SwapnilMk&theme=flat&no-frame=false&no-bg=true&margin-w=4&margin-h=4" />
+      <img src="https://github-profile-trophy.vercel.app/?username=SwapnilMk&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4" alt="GitHub Trophies" />
+    </picture>
+  </a>
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div width="100%" align="center">
+  <a href="https://github.com/SwapnilMk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&theme=radical&hide_border=true&card_width=495&include_all_commits=true&count_private=true&show_icons=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&include_all_commits=true&count_private=true&show_icons=true&card_width=495" />
+      <img width="400px" align="center" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=SwapnilMk&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&card_width=495" alt="GitHub Stats" />
+    </picture>
+  </a>
+  <a href="https://github.com/SwapnilMk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SwapnilMk&theme=radical&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SwapnilMk" />
+      <img width="400px" align="center" src="https://streak-stats.demolab.com?user=SwapnilMk&theme=radical&hide_border=true" alt="Streak Stats" />
+    </picture>
+  </a>
+</div>
+
+<h2 align="center">🔥 Language & Coding Activity</h2>
+
+<div width="100%" align="center">
+  <a href="https://github.com/SwapnilMk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical&hide_border=true&langs_count=14&size_weight=0.5&count_weight=0.5" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&langs_count=14&size_weight=0.5&count_weight=0.5" />
+      <img align="center" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=SwapnilMk&layout=compact&theme=radical&hide_border=true&langs_count=14&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
+    </picture>
+  </a>
+  <a href="https://github.com/SwapnilMk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/wakatime?username=SwapnilMk&layout=compact&theme=radical&hide_border=true&langs_count=14&hide=other" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-mu-dusky.vercel.app/api/wakatime?username=SwapnilMk&layout=compact&langs_count=14&hide=other" />
+      <img align="center" src="https://github-readme-stats-mu-dusky.vercel.app/api/wakatime?username=SwapnilMk&layout=compact&theme=radical&hide_border=true&langs_count=14&hide=other" alt="Wakatime Stats" />
+    </picture>
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/Platane/snk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SwapnilMk/SwapnilMk/blob/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/SwapnilMk/SwapnilMk/blob/output/github-snake.svg" />
+      <img width="804px" alt="github-snake" src="https://github.com/SwapnilMk/SwapnilMk/blob/output/github-snake-dark.svg" />
+    </picture>
+  </a>
+</div>
+
+---
+
+## 🏅 Achievements
+
+<div align="center">
+  <a href="https://holopin.io/@SwapnilMk">
+    <img src="https://holopin.me/SwapnilMk" alt="SwapnilMk's Holopin badges" />
+  </a>
 </div>
 
 ---
 
 ## ☕ Support Me
 
-<a href="https://www.buymeacoffee.com/mswapnilmk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" /></a>
+<div align="center">
+  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="Wave" />
+  <em><b>I love connecting with different people</b> — if you want to say <b>hi, I'll be happy to meet you!</b> :)</em>
+  <br /><br />
+  <a href="https://www.buymeacoffee.com/mswapnilmk" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" />
+  </a>
+</div>
+
+<br />
+
+> *"The soul becomes dyed with the color of its thoughts."* — **Marcus Aurelius**
