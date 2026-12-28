@@ -26,7 +26,7 @@ jobs:
           const fs = require("fs");
 
           const BLOG_TS_URL =
-            "https://raw.githubusercontent.com/SwapnilMk/portfolio-website/main/config/blog.ts";
+            "https://raw.githubusercontent.com/SwapnilMk/portfolio-website/master/config/blog.ts";
           const SITE_BLOG_URL = "https://iamswapnil.com/blog";
           const START_MARKER = "<!-- BLOG-POST-LIST:START -->";
           const END_MARKER = "<!-- BLOG-POST-LIST:END -->";
@@ -40,7 +40,7 @@ jobs:
 
             // Match top-level post entries in blogPosts array
             const postRegex =
-              /slug:\s*"([^"]+)"[\s\S]*?title:\s*(?:\n\s*)?"([^"]+)"[\s\S]*?date:\s*"([^"]+)"[\s\S]*?readingTime:\s*"([^"]+)"/g;
+              /slug:\s*"([^"]+)"[\s\S]*?title:\s*(?:\r?\n\s*)?"([^"]+)"[\s\S]*?date:\s*"([^"]+)"[\s\S]*?readingTime:\s*"([^"]+)"/g;
 
             const posts = [];
             let match;
